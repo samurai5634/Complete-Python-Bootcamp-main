@@ -1,0 +1,28 @@
+<H1>
+Hommie YOU HAVE {{results}} the shit out of it
+</H1>
+
+ <html>
+<h2>
+    Final Results
+</h2>
+<body>
+
+    {% if results >= 50 %}
+    YOU have passed with {{results}}
+    {%else%}
+    YOU have failed with {{results}}
+    {%endif%}     
+   
+   {% for key,value in resu.items()%}
+     
+      {# This is the comment section #}
+      <h1>{{ key }}<h1>
+      <h2>{{ value }}</h2>
+
+    
+     {% endfor %}
+
+    
+</body>
+</html>
